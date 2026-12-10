@@ -11,14 +11,14 @@ Goal: classify CIFAR-10 images (60,000 images, 32x32, 10 classes) with a CNN bui
 - `data/` - 10 CIFAR-10 test images, one per class.
 - `demo-images/` - 10 full-size photos, one per class, for trying the app.
 - `cifar10-project-report.pdf` - project report for submission (4 pages).
-- `cifar10-project-presentation.pptx` - presentation (16 slides).
+- `cifar10-project-presentation.pptx` - presentation (18 slides).
 - `streamlit_app/app.py` - demo app (upload images, get predictions).
 
 ## Results (measured, on the CIFAR-10 test set)
 
 | Model | Test accuracy |
 |---|---|
-| From-scratch improved CNN | 83.7% - 85.2% across runs (no fixed seed, so each run varies a little) |
+| From-scratch improved CNN | 83.69% (runs vary a little, no fixed seed) |
 | VGG16, head-only training | 77.08% validation |
 | VGG16, fine-tuned (best model) | 87.56% |
 
