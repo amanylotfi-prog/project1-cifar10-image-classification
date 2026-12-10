@@ -39,7 +39,7 @@ from tensorflow.keras.applications.vgg16 import preprocess_input
 
 @st.cache_resource
 def load_model():
-    return tf.keras.models.load_model(MODEL_FILE)
+    return tf.keras.models.load_model(MODEL_FILE, custom_objects={'preprocess_input': preprocess_input})
 
 model = load_model()
 st.success("Model loaded: VGG16 fine-tuned (block5), 87.56% test accuracy.")
