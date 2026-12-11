@@ -1,5 +1,7 @@
 # Project 1 - Deep Learning: Image Classification with CNN
 
+[Try the live demo](https://project1-cifar10-image-classification-tlyfhvpvteahxwqleuzcag.streamlit.app/)
+
 Ironhack AI Engineering bootcamp, Project 1.
 Goal: classify CIFAR-10 images (60,000 images, 32x32, 10 classes) with a CNN built from scratch, then beat it with transfer learning.
 
